@@ -4,3 +4,9 @@
 @media(min-width:600px){body{padding:30px 0;background:radial-gradient(ellipse at 50% 30%,#f8fbff,#dce7fa);min-height:100vh}.app-shell{min-height:0;border-radius:35px;box-shadow:0 25px 80px #274c8b26,0 0 0 1px #ffffffcc}.hero{height:249px}.home-indicator{height:29px}}
 @media(max-width:360px){.brand-copy h1{font-size:14px}.brand-row{gap:8px}.wechat-menu{width:83px;gap:10px}.hero h2{font-size:31px}.hero-copy{left:20px}.team-card{padding-right:14px}.team-top h2{font-size:19px}.team-top p{font-size:12px}.action-card{padding-left:14px}.card-art{right:7px}.gift{right:7px;transform:scale(.9)}.event-meta{font-size:10px}.hero{height:220px}}
 @media(prefers-reduced-motion:no-preference){dialog[open]{animation:sheet-in .18s ease-out}button{transition:filter .15s,transform .15s}@keyframes sheet-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}}
+/* Subtle looping motion for the treasure illustration. */
+.hero{background-size:100% 100%;animation:desert-breathe 5s ease-in-out infinite alternate}
+.hero:after{content:"";position:absolute;inset:36% 0 0 56%;background:url("assets/cowboy-mascot.png") center bottom/contain no-repeat;pointer-events:none;animation:mascot-bob 2.4s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes desert-breathe{from{background-size:100% 100%}to{background-size:103% 103%}}
+@keyframes mascot-bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-3px) rotate(-.6deg)}}
+@media(prefers-reduced-motion:reduce){.hero,.hero:after{animation:none}}
