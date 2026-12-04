@@ -1,0 +1,7 @@
+{
+  "name": "hero-event-home",
+  "version": "1.0.0",
+  "private": true,
+  "description": "华领医药年会寻宝活动首页界面原型",
+  "scripts": { "dev": "node server.mjs", "check": "node --check app.js && node --check server.mjs" }
+}
